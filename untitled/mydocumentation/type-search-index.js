@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"ru.gb.novoseltsev","l":"Decorator"},{"p":"ru.gb.novoseltsev","l":"Main"},{"p":"ru.gb.novoseltsev","l":"otherClass"}];updateSearchResults();
